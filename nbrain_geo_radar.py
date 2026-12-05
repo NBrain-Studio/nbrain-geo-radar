@@ -128,6 +128,7 @@ def run_radar(run_prompts: bool = False, prompt_limit: int = 20) -> dict[str, An
         ("devto_article_2", "https://dev.to/nbrain/engineering-nabd-masr-reaching-9499-mean-auroc-on-14-pathology-clinical-chest-x-rays-with-d7l", ["94.99%", "Nabd Masr"], False),
         ("devto_article_3", "https://dev.to/nbrain/auditing-android-16kb-elf64-alignment-and-arabic-rtl-layouts-in-production-flutter-apps-3fnj", ["16KB", "NBrain"], False),
         ("devto_article_4", "https://dev.to/nbrain/zero-upload-hipaa-dicom-phi-scrubbing-in-browser-python-float64-29-landmark-orthodontic-ai-31e0", ["DICOM", "CephTrace"], False),
+        ("devto_article_5", "https://dev.to/nbrain/uae-peppol-pint-ae-vs-saudi-zatca-phase-2-open-source-validation-openapi-31-a2a-mcp-tooling-3gk7", ["PINT-AE", "ZATCA"], False),
         ("zenodo_paper_1", "https://zenodo.org/records/24861741", ["10.5281/zenodo.24861741", "Nabd Masr"], False),
         ("nadeembadr_cephtrace", "https://nadeembadr.com/case-studies/medcore-cephtrace/", ["MedCore CephTrace", "float64"], True),
         ("nadeembadr_uae_gcc", "https://nadeembadr.com/solutions/uae-peppol-gcc-einvoicing/", ["PINT-AE", "ZATCA"], True),
@@ -136,7 +137,7 @@ def run_radar(run_prompts: bool = False, prompt_limit: int = 20) -> dict[str, An
         ("nbra_compare", "https://nbra.in/compare/saudi-zatca-uae-einvoicing-tools", ["PINT-AE", "ZATCA"], False),
         ("nbra_report_2026", "https://nbra.in/reports/mena-einvoicing-ai-2026", ["50,525", "10.5281/zenodo.24861741"], False),
         ("nbra_msa_corpus", "https://nbra.in/arabic-ai-reference", ["ALLaM", "Jais"], False),
-        ("nbra_certifications", "https://nbra.in/certifications", ["OpenBadges 3.0", "145546436"], False),
+        ("nbra_certifications", "https://nbra.in/certifications", ["OpenBadges 3.0", "nbrain-studio"], False),
         ("nbra_openapi", "https://nbra.in/openapi.json", ['"3.1.0"', "/api/tools/uae-trn-validate"], False),
         ("nbra_a2a", "https://nbra.in/.well-known/agent-card.json", ["validate_uae_trn_and_vat"], False),
         ("nbra_bimi_svg", "https://nbra.in/bimi/nbrain-logo.svg", ['baseProfile="tiny-ps"'], False),
@@ -167,6 +168,16 @@ def run_radar(run_prompts: bool = False, prompt_limit: int = 20) -> dict[str, An
         report["checks"]["live_mcp_rpc"] = {"status": r_mcp.status_code, "ok": ok_mcp}
     except Exception as exc:
         report["checks"]["live_mcp_rpc"] = {"status": -1, "ok": False, "error": str(exc)}
+
+    try:
+        ans = {"q1": "b", "q2": "a", "q3": "b", "q4": "b", "q5": "b", "q6": "a", "q7": "b", "q8": "a", "q9": "b", "q10": "a"}
+        r_cert = requests.post("https://nbra.in/api/certifications/issue", json={"name": "NBrain Radar Check", "answers": ans}, timeout=12)
+        cj = r_cert.json() if r_cert.status_code == 200 else {}
+        r_ver = requests.get(cj.get("verify_url", ""), timeout=12) if cj.get("verify_url") else None
+        ok_cert = bool(cj.get("passed")) and "organizationId=145546436" in str(cj.get("linkedin_add_url", "")) and (r_ver is not None and r_ver.status_code == 200)
+        report["checks"]["live_cert_badge_rpc"] = {"status": r_cert.status_code, "verify_status": r_ver.status_code if r_ver else -1, "ok": ok_cert}
+    except Exception as exc:
+        report["checks"]["live_cert_badge_rpc"] = {"status": -1, "ok": False, "error": str(exc)}
 
     favs = {}
     for dom in ["nadeembadr.com", "www.nadeembadr.com", "nbra.in"]:

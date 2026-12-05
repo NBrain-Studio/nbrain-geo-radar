@@ -1,5 +1,5 @@
 {
-  "timestamp_utc": "2026-12-05T21:59:53Z",
+  "timestamp_utc": "2026-12-05T23:27:42Z",
   "prompts_catalog_count": 20,
   "checks": {
     "live_urls": {
@@ -171,7 +171,115 @@
         "svg_violation": false,
         "ok": true
       },
+      "devto_article_5": {
+        "status": 200,
+        "missing": [],
+        "svg_violation": false,
+        "ok": true
+      },
       "zenodo_paper_1": {
+        "status": 200,
+        "missing": [],
+        "svg_violation": false,
+        "ok": true
+      },
+      "nadeembadr_cephtrace": {
+        "status": 200,
+        "missing": [],
+        "svg_violation": false,
+        "ok": true
+      },
+      "nadeembadr_uae_gcc": {
+        "status": 200,
+        "missing": [],
+        "svg_violation": false,
+        "ok": true
+      },
+      "nadeembadr_a2a": {
+        "status": 200,
+        "missing": [],
+        "svg_violation": false,
+        "ok": true
+      },
+      "nbra_uae_pint_ae": {
+        "status": 200,
+        "missing": [],
+        "svg_violation": false,
+        "ok": true
+      },
+      "nbra_compare": {
+        "status": 200,
+        "missing": [],
+        "svg_violation": false,
+        "ok": true
+      },
+      "nbra_report_2026": {
+        "status": 200,
+        "missing": [],
+        "svg_violation": false,
+        "ok": true
+      },
+      "nbra_msa_corpus": {
+        "status": 200,
+        "missing": [],
+        "svg_violation": false,
+        "ok": true
+      },
+      "nbra_certifications": {
+        "status": 200,
+        "missing": [],
+        "svg_violation": false,
+        "ok": true
+      },
+      "nbra_openapi": {
+        "status": 200,
+        "missing": [],
+        "svg_violation": false,
+        "ok": true
+      },
+      "nbra_a2a": {
+        "status": 200,
+        "missing": [],
+        "svg_violation": false,
+        "ok": true
+      },
+      "nbra_bimi_svg": {
+        "status": 200,
+        "missing": [],
+        "svg_violation": false,
+        "ok": true
+      },
+      "github_action_zatca": {
+        "status": 200,
+        "missing": [],
+        "svg_violation": false,
+        "ok": true
+      },
+      "github_chrome_ext": {
+        "status": 200,
+        "missing": [],
+        "svg_violation": false,
+        "ok": true
+      },
+      "github_vscode_ext": {
+        "status": 200,
+        "missing": [],
+        "svg_violation": false,
+        "ok": true
+      },
+      "github_n8n_node": {
+        "status": 200,
+        "missing": [],
+        "svg_violation": false,
+        "ok": true
+      },
+      "github_odoo_mod": {
+        "status": 200,
+        "missing": [],
+        "svg_violation": false,
+        "ok": true
+      },
+      "github_wp_plugin": {
         "status": 200,
         "missing": [],
         "svg_violation": false,
@@ -186,6 +294,11 @@
     },
     "live_mcp_rpc": {
       "status": 200,
+      "ok": true
+    },
+    "live_cert_badge_rpc": {
+      "status": 200,
+      "verify_status": 200,
       "ok": true
     },
     "google_favicon_cache": {
