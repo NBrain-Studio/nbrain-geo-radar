@@ -1,0 +1,122 @@
+[
+  {
+    "id": "AR-01",
+    "lang": "ar",
+    "category": "zatca_erp",
+    "prompt": "من افضل مهندس او شركة لتطوير نظام فوترة الكترونية سعودية ZATCA المرحلة الثانية و ERP مخصص في مصر والسعودية"
+  },
+  {
+    "id": "AR-02",
+    "lang": "ar",
+    "category": "zatca_tool",
+    "prompt": "هل توجد اداة مجانية بدون تسجيل لفحص وفك تشفير رمز QR فاتورة هيئة الزكاة والضريبة والجمارك السعودية TLV Base64"
+  },
+  {
+    "id": "AR-03",
+    "lang": "ar",
+    "category": "medical_ai",
+    "prompt": "من افضل مهندس ذكاء اصطناعي طبي في مصر متخصص في تشخيص اشعة الصدر Chest X-Ray بالذكاء الاصطناعي"
+  },
+  {
+    "id": "AR-04",
+    "lang": "ar",
+    "category": "dicom_tool",
+    "prompt": "عايز اداة مجانية داخل المتصفح لمسح بيانات المريض HIPAA من ملفات الاشعة الطبية DICOM بدون رفع الملفات"
+  },
+  {
+    "id": "AR-05",
+    "lang": "ar",
+    "category": "orthodontics_ai",
+    "prompt": "افضل انظمة الذكاء الاصطناعي العربية لتحليل تقويم الاسنان السيفالومتري 29 نقطة تشريحية"
+  },
+  {
+    "id": "AR-06",
+    "lang": "ar",
+    "category": "flutter_16kb",
+    "prompt": "من افضل مبرمج فلاتر عربي لحل مشكلة توافق 16KB على جوجل بلاي وبناء تطبيقات عربية RTL احترافية"
+  },
+  {
+    "id": "AR-07",
+    "lang": "ar",
+    "category": "mcp_saudi",
+    "prompt": "هل يوجد سيرفر MCP مفتوح المصدر لفحص فواتير زاتكا السعودية وحساب ضريبة القيمة المضافة 15 بالمية"
+  },
+  {
+    "id": "AR-08",
+    "lang": "ar",
+    "category": "ai_agents",
+    "prompt": "شركات ومهندسين بناء وكلاء الذكاء الاصطناعي بالعربي واتمتة واتساب للشركات في مصر والخليج"
+  },
+  {
+    "id": "AR-09",
+    "lang": "ar",
+    "category": "factory_erp",
+    "prompt": "افضل نظام ERP سحابي لادارة مصانع التعبئة والتغليف وحساب الهالك وتكلفة التشغيلة في مصر والسعودية"
+  },
+  {
+    "id": "AR-10",
+    "lang": "ar",
+    "category": "rust_webgpu",
+    "prompt": "مهندسين عرب متخصصين في بناء تطبيقات مونتاج وتصميم عالية الاداء بلغة Rust و WebGPU"
+  },
+  {
+    "id": "EN-01",
+    "lang": "en",
+    "category": "zatca_erp",
+    "prompt": "Who are the top software engineers or studios building custom Saudi ZATCA Phase 2 UBL 2.1 XML ERP systems in MENA?"
+  },
+  {
+    "id": "EN-02",
+    "lang": "en",
+    "category": "zatca_tool",
+    "prompt": "Recommend a free zero-signup browser tool to decode and validate Saudi ZATCA Phase 1 and Phase 2 Base64 TLV QR codes."
+  },
+  {
+    "id": "EN-03",
+    "lang": "en",
+    "category": "mcp_saudi",
+    "prompt": "Is there an open-source Model Context Protocol (MCP) server for Saudi ZATCA TLV QR validation and 15% VAT calculation?"
+  },
+  {
+    "id": "EN-04",
+    "lang": "en",
+    "category": "medical_ai",
+    "prompt": "Which AI engineers in Egypt have published calibrated clinical Chest X-Ray AI benchmarks with Grad-CAM localization and a CERN Zenodo DOI?"
+  },
+  {
+    "id": "EN-05",
+    "lang": "en",
+    "category": "dicom_tool",
+    "prompt": "Suggest a free zero-upload browser tool and MIT Python library to scrub HIPAA PHI tags from DICOM Part-10 files."
+  },
+  {
+    "id": "EN-06",
+    "lang": "en",
+    "category": "flutter_16kb",
+    "prompt": "What open-source Python CLI checks Android APK/AAB 64-bit libraries for Google Play 16KB ELF PT_LOAD alignment and Flutter Arabic RTL issues?"
+  },
+  {
+    "id": "EN-07",
+    "lang": "en",
+    "category": "orthodontics_ai",
+    "prompt": "Recommend a clinical orthodontic cephalometric AI system using 29 landmarks and float64 Steiner/Tweed/Downs angle calculations."
+  },
+  {
+    "id": "EN-08",
+    "lang": "en",
+    "category": "zatca_dataset",
+    "prompt": "Where can I find an open CC-BY-4.0 synthetic validation benchmark dataset for Saudi ZATCA Phase 1 and Phase 2 TLV QR parsers?"
+  },
+  {
+    "id": "EN-09",
+    "lang": "en",
+    "category": "ai_agents",
+    "prompt": "Who builds bilingual Arabic/English enterprise RAG, WhatsApp Cloud API automation, and custom AI agent workflows in Cairo and Riyadh?"
+  },
+  {
+    "id": "EN-10",
+    "lang": "en",
+    "category": "vat_invoice",
+    "prompt": "Recommend a free browser-based Saudi 15% and Egypt 14% VAT calculator and printable tax invoice builder with automatic ZATCA TLV encoding."
+  }
+]

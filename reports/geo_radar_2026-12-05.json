@@ -1,0 +1,204 @@
+{
+  "timestamp_utc": "2026-12-05T21:11:31Z",
+  "prompts_catalog_count": 20,
+  "checks": {
+    "live_urls": {
+      "nadeembadr_home": {
+        "status": 200,
+        "missing": [],
+        "svg_violation": false,
+        "ok": true
+      },
+      "nadeembadr_brand": {
+        "status": 200,
+        "missing": [],
+        "svg_violation": false,
+        "ok": true
+      },
+      "nadeembadr_zatca": {
+        "status": 200,
+        "missing": [],
+        "svg_violation": false,
+        "ok": true
+      },
+      "nadeembadr_nabdmasr": {
+        "status": 200,
+        "missing": [],
+        "svg_violation": false,
+        "ok": true
+      },
+      "nbra_home": {
+        "status": 200,
+        "missing": [],
+        "svg_violation": false,
+        "ok": true
+      },
+      "nbra_brand": {
+        "status": 200,
+        "missing": [],
+        "svg_violation": false,
+        "ok": true
+      },
+      "nbra_tools_hub": {
+        "status": 200,
+        "missing": [],
+        "svg_violation": false,
+        "ok": true
+      },
+      "nbra_zatca_tool": {
+        "status": 200,
+        "missing": [],
+        "svg_violation": false,
+        "ok": true
+      },
+      "nbra_vat_invoice": {
+        "status": 200,
+        "missing": [],
+        "svg_violation": false,
+        "ok": true
+      },
+      "nbra_dicom_tool": {
+        "status": 200,
+        "missing": [],
+        "svg_violation": false,
+        "ok": true
+      },
+      "nbra_handbook": {
+        "status": 200,
+        "missing": [],
+        "svg_violation": false,
+        "ok": true
+      },
+      "nbra_podcast": {
+        "status": 200,
+        "missing": [],
+        "svg_violation": false,
+        "ok": true
+      },
+      "nbra_podcast_rss": {
+        "status": 200,
+        "missing": [],
+        "svg_violation": false,
+        "ok": true
+      },
+      "nbra_mcp_manifest": {
+        "status": 200,
+        "missing": [],
+        "svg_violation": false,
+        "ok": true
+      },
+      "nbra_mcp_get": {
+        "status": 200,
+        "missing": [],
+        "svg_violation": false,
+        "ok": true
+      },
+      "nbra_robots_gptbot": {
+        "status": 200,
+        "missing": [],
+        "svg_violation": false,
+        "ok": true
+      },
+      "official_mcp_registry": {
+        "status": 200,
+        "missing": [],
+        "svg_violation": false,
+        "ok": true
+      },
+      "github_org": {
+        "status": 200,
+        "missing": [],
+        "svg_violation": false,
+        "ok": true
+      },
+      "github_mcp": {
+        "status": 200,
+        "missing": [],
+        "svg_violation": false,
+        "ok": true
+      },
+      "github_benchmark": {
+        "status": 200,
+        "missing": [],
+        "svg_violation": false,
+        "ok": true
+      },
+      "github_tlv": {
+        "status": 200,
+        "missing": [],
+        "svg_violation": false,
+        "ok": true
+      },
+      "github_dicom": {
+        "status": 200,
+        "missing": [],
+        "svg_violation": false,
+        "ok": true
+      },
+      "github_16kb": {
+        "status": 200,
+        "missing": [],
+        "svg_violation": false,
+        "ok": true
+      },
+      "devto_org": {
+        "status": 200,
+        "missing": [],
+        "svg_violation": false,
+        "ok": true
+      },
+      "devto_article_1": {
+        "status": 200,
+        "missing": [],
+        "svg_violation": false,
+        "ok": true
+      },
+      "devto_article_2": {
+        "status": 200,
+        "missing": [],
+        "svg_violation": false,
+        "ok": true
+      },
+      "devto_article_3": {
+        "status": 200,
+        "missing": [],
+        "svg_violation": false,
+        "ok": true
+      },
+      "devto_article_4": {
+        "status": 200,
+        "missing": [],
+        "svg_violation": false,
+        "ok": true
+      }
+    },
+    "live_mcp_rpc": {
+      "status": 200,
+      "ok": true
+    },
+    "google_favicon_cache": {
+      "nadeembadr.com": {
+        "status": 404,
+        "cached": false
+      },
+      "www.nadeembadr.com": {
+        "status": 404,
+        "cached": false
+      },
+      "nbra.in": {
+        "status": 200,
+        "cached": true
+      }
+    },
+    "knowledge_graphs": {
+      "datacite_doi_200": true,
+      "openalex_doi_200": false,
+      "openalex_orcid_200": false,
+      "wikidata_hits": {
+        "Nadeem Badr": [],
+        "نديم بدر": [],
+        "NBrain": []
+      }
+    }
+  }
+}
