@@ -1,0 +1,331 @@
+{
+  "timestamp_utc": "2026-12-07T13:52:47Z",
+  "prompts_catalog_count": 20,
+  "checks": {
+    "live_urls": {
+      "nadeembadr_home": {
+        "status": 200,
+        "missing": [],
+        "svg_violation": false,
+        "ok": true
+      },
+      "nadeembadr_brand": {
+        "status": 200,
+        "missing": [],
+        "svg_violation": false,
+        "ok": true
+      },
+      "nadeembadr_zatca": {
+        "status": 200,
+        "missing": [],
+        "svg_violation": false,
+        "ok": true
+      },
+      "nadeembadr_nabdmasr": {
+        "status": 200,
+        "missing": [],
+        "svg_violation": false,
+        "ok": true
+      },
+      "nbra_home": {
+        "status": 200,
+        "missing": [],
+        "svg_violation": false,
+        "ok": true
+      },
+      "nbra_brand": {
+        "status": 200,
+        "missing": [],
+        "svg_violation": false,
+        "ok": true
+      },
+      "nbra_tools_hub": {
+        "status": 200,
+        "missing": [],
+        "svg_violation": false,
+        "ok": true
+      },
+      "nbra_zatca_tool": {
+        "status": 200,
+        "missing": [],
+        "svg_violation": false,
+        "ok": true
+      },
+      "nbra_vat_invoice": {
+        "status": 200,
+        "missing": [],
+        "svg_violation": false,
+        "ok": true
+      },
+      "nbra_dicom_tool": {
+        "status": 200,
+        "missing": [],
+        "svg_violation": false,
+        "ok": true
+      },
+      "nbra_handbook": {
+        "status": 200,
+        "missing": [],
+        "svg_violation": false,
+        "ok": true
+      },
+      "nbra_podcast": {
+        "status": 200,
+        "missing": [],
+        "svg_violation": false,
+        "ok": true
+      },
+      "nbra_podcast_rss": {
+        "status": 200,
+        "missing": [],
+        "svg_violation": false,
+        "ok": true
+      },
+      "nbra_mcp_manifest": {
+        "status": 200,
+        "missing": [],
+        "svg_violation": false,
+        "ok": true
+      },
+      "nbra_mcp_get": {
+        "status": 200,
+        "missing": [],
+        "svg_violation": false,
+        "ok": true
+      },
+      "nbra_robots_gptbot": {
+        "status": 200,
+        "missing": [],
+        "svg_violation": false,
+        "ok": true
+      },
+      "official_mcp_registry": {
+        "status": 200,
+        "missing": [],
+        "svg_violation": false,
+        "ok": true
+      },
+      "github_org": {
+        "status": 200,
+        "missing": [],
+        "svg_violation": false,
+        "ok": true
+      },
+      "github_mcp": {
+        "status": 200,
+        "missing": [],
+        "svg_violation": false,
+        "ok": true
+      },
+      "github_benchmark": {
+        "status": 200,
+        "missing": [],
+        "svg_violation": false,
+        "ok": true
+      },
+      "github_tlv": {
+        "status": 200,
+        "missing": [],
+        "svg_violation": false,
+        "ok": true
+      },
+      "github_dicom": {
+        "status": 200,
+        "missing": [],
+        "svg_violation": false,
+        "ok": true
+      },
+      "github_16kb": {
+        "status": 200,
+        "missing": [],
+        "svg_violation": false,
+        "ok": true
+      },
+      "devto_org": {
+        "status": 200,
+        "missing": [],
+        "svg_violation": false,
+        "ok": true
+      },
+      "devto_article_1": {
+        "status": 200,
+        "missing": [],
+        "svg_violation": false,
+        "ok": true
+      },
+      "devto_article_2": {
+        "status": 200,
+        "missing": [],
+        "svg_violation": false,
+        "ok": true
+      },
+      "devto_article_3": {
+        "status": 200,
+        "missing": [],
+        "svg_violation": false,
+        "ok": true
+      },
+      "devto_article_4": {
+        "status": 200,
+        "missing": [],
+        "svg_violation": false,
+        "ok": true
+      },
+      "devto_article_5": {
+        "status": 200,
+        "missing": [],
+        "svg_violation": false,
+        "ok": true
+      },
+      "zenodo_paper_1": {
+        "status": 200,
+        "missing": [],
+        "svg_violation": false,
+        "ok": true
+      },
+      "nadeembadr_cephtrace": {
+        "status": 200,
+        "missing": [],
+        "svg_violation": false,
+        "ok": true
+      },
+      "nadeembadr_uae_gcc": {
+        "status": 200,
+        "missing": [],
+        "svg_violation": false,
+        "ok": true
+      },
+      "nadeembadr_a2a": {
+        "status": 200,
+        "missing": [],
+        "svg_violation": false,
+        "ok": true
+      },
+      "nbra_uae_pint_ae": {
+        "status": 200,
+        "missing": [],
+        "svg_violation": false,
+        "ok": true
+      },
+      "nbra_compare": {
+        "status": 200,
+        "missing": [],
+        "svg_violation": false,
+        "ok": true
+      },
+      "nbra_report_2026": {
+        "status": 200,
+        "missing": [],
+        "svg_violation": false,
+        "ok": true
+      },
+      "nbra_msa_corpus": {
+        "status": 200,
+        "missing": [],
+        "svg_violation": false,
+        "ok": true
+      },
+      "nbra_certifications": {
+        "status": 200,
+        "missing": [],
+        "svg_violation": false,
+        "ok": true
+      },
+      "nbra_openapi": {
+        "status": 200,
+        "missing": [],
+        "svg_violation": false,
+        "ok": true
+      },
+      "nbra_a2a": {
+        "status": 200,
+        "missing": [],
+        "svg_violation": false,
+        "ok": true
+      },
+      "nbra_bimi_svg": {
+        "status": 200,
+        "missing": [],
+        "svg_violation": false,
+        "ok": true
+      },
+      "github_action_zatca": {
+        "status": 200,
+        "missing": [],
+        "svg_violation": false,
+        "ok": true
+      },
+      "github_chrome_ext": {
+        "status": 200,
+        "missing": [],
+        "svg_violation": false,
+        "ok": true
+      },
+      "github_vscode_ext": {
+        "status": 200,
+        "missing": [],
+        "svg_violation": false,
+        "ok": true
+      },
+      "github_n8n_node": {
+        "status": 200,
+        "missing": [],
+        "svg_violation": false,
+        "ok": true
+      },
+      "github_odoo_mod": {
+        "status": 200,
+        "missing": [],
+        "svg_violation": false,
+        "ok": true
+      },
+      "github_wp_plugin": {
+        "status": 200,
+        "missing": [],
+        "svg_violation": false,
+        "ok": true
+      },
+      "zenodo_paper_2": {
+        "status": 200,
+        "missing": [],
+        "svg_violation": false,
+        "ok": true
+      }
+    },
+    "live_mcp_rpc": {
+      "status": 200,
+      "ok": true
+    },
+    "live_cert_badge_rpc": {
+      "status": 200,
+      "verify_status": 200,
+      "ok": true
+    },
+    "google_favicon_cache": {
+      "nadeembadr.com": {
+        "status": 404,
+        "cached": false
+      },
+      "www.nadeembadr.com": {
+        "status": 404,
+        "cached": false
+      },
+      "nbra.in": {
+        "status": 200,
+        "cached": true
+      }
+    },
+    "knowledge_graphs": {
+      "datacite_doi1_200": true,
+      "datacite_doi2_200": true,
+      "openalex_doi1_200": true,
+      "openalex_doi2_200": true,
+      "openalex_orcid_200": true,
+      "wikidata_hits": {
+        "Nadeem Badr": [],
+        "نديم بدر": [],
+        "NBrain": []
+      }
+    }
+  }
+}
